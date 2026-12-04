@@ -11,98 +11,374 @@
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; }
-  h1 { margin:0 0 4px; font-size:28px; letter-spacing:.2px; }
-  h1 span { color:var(--brand); }
-  h2 { font-size:19px; margin:28px 0 8px; }
-  .meta { color:var(--muted); font-size:14px; margin-bottom:8px; }
-  .highlight { background:color-mix(in srgb, var(--brand) 10%, transparent); border-left:4px solid var(--brand); padding:12px 14px; border-radius:8px; font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; overflow-wrap:anywhere; }
+  .lang { text-align:right; font-size:14px; margin:0 0 12px; }
+  h1 { margin:0 0 8px; font-size:28px; letter-spacing:.2px; }
+  h2 { font-size:21px; margin:28px 0 8px; }
+  h3 { font-size:18px; margin:22px 0 6px; }
+  table { border-collapse:collapse; width:100%; font-size:15px; margin:12px 0; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
   code { font-size:.92em; word-break:break-all; }
   a { color:var(--brand); }
   hr { border:none; border-top:1px solid var(--line); margin:40px 0; }
-  ul { padding-left:22px; }
+  ul, ol { padding-left:22px; }
 </style>
 </head>
 <body>
 <main>
 <div class="card">
-  <h1><span>SORTVERSE</span> — Privacy Policy</h1>
-  <p class="meta">Effective date: 24 November 2026 · Developer: ir-As Games · Contact: <a href="mailto:irasyazilim@gmail.com">irasyazilim@gmail.com</a></p>
-  <p>This policy explains what information the SORTVERSE mobile game ("the Game") collects and how it is used. It applies to the Game for Android (version 1.1 and later), distributed through Google Play.</p>
-
-  <h2>Changes in this version</h2>
-  <ul>
-    <li>New in section 4: optional cloud save, leaderboards and achievements through Google Play Games. Both work only if you sign in to Google Play Games, and the data goes to Google, not to us.</li>
-    <li>Sections 1, 5, 7 and 8 and the Turkish summary were updated to match.</li>
-    <li>Everything else (no ads, no analytics, nothing sent to us, purchases through Google Play, the time request) is unchanged.</li>
-  </ul>
-
-  <h2>1. Information we collect</h2>
-  <p class="highlight">We, the developer, do not collect, receive, store or share any personal information through the Game.</p>
-  <p>The only optional features that involve another party are the cloud save and the leaderboards in section 4. They store data in your own Google Play Games account at Google, not with us.</p>
-  <ul>
-    <li>The Game does not require an account or sign-in. You can optionally sign in to Google Play Games to use the cloud save and the leaderboards (section 4).</li>
-    <li>The Game does not contain advertising and does not use the Android Advertising ID.</li>
-    <li>The Game does not include analytics, tracking or crash-reporting services. Game events that the Game keeps for its own use (for example "level completed") stay in the device's memory while the Game runs. They are not saved to a file and not sent anywhere.</li>
-    <li>We have no server that receives data from the Game. (The optional cloud save and leaderboards go to Google, section 4.)</li>
-  </ul>
-
-  <h2>2. Purchases and subscriptions</h2>
-  <p>The Game offers optional purchases: coin and gem packs, a Starter Pack, a Season Pass, limited-time offers and a monthly "VIP" subscription.</p>
-  <ul>
-    <li><strong>Google Play handles the payment.</strong> Purchases and subscriptions run through Google Play Billing under Google's terms and privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). We never see or receive your payment card or account details. Google tells us nothing about you beyond the confirmation the Game needs on your device.</li>
-    <li><strong>What the Game keeps on your device.</strong> When Google Play confirms a purchase, the Game checks Google's digital signature on the confirmation, delivers the item once, and saves a small record in its local save file: the order identifier (or purchase token), the product name (for example <code>gems_s</code>) and whether the item was delivered. This record stops the same purchase from being delivered twice and lets the Game restore what you bought. It stays on your device and is not sent to us.</li>
-    <li><strong>Restoring purchases.</strong> Items you bought that are not consumed (such as the Season Pass) and your VIP subscription are read again from Google Play when the Game starts and when you tap "Restore purchases". The answer comes from Google Play to your device.</li>
-    <li><strong>Subscription.</strong> VIP renews automatically every month until you cancel it. You can cancel any time in Google Play (Menu, Payments and subscriptions, Subscriptions) or from the "Manage" button in the Game, which opens the Google Play subscription page. Refunds are handled by Google Play under its policies; if a purchase is refunded or a subscription ends, the Game removes the item or benefit the next time it reads your purchases.</li>
-    <li><strong>Prices</strong> shown in the Game are the prices Google Play reports for your country and currency.</li>
-  </ul>
-
-  <h2>3. The time request</h2>
-  <p>Limited-time offers and the Season Pass need a trustworthy date. When the Game starts, when you return to it, and about every six hours while it is open, it sends one HTTPS request to <code>https://www.google.com/generate_204</code> and reads the date and time from the reply. Nothing is added to this request: no identifier, no cookie from the Game, no information about you, your device or your progress. As with any web request, Google receives your device's IP address and standard technical request information (such as the user-agent text of the Unity engine) and handles it under Google's privacy policy. We receive nothing. If the request fails (for example you are offline), the Game simply keeps playing and hides the time-limited features until a later request succeeds.</p>
-
-  <h2>4. What stays on your device</h2>
-  <p>Your progress, settings (language, sound, vibration and similar), collected rewards, decorations and the purchase record from section 2 are saved in a file in the Game's private storage on your device. We do not receive this file. If you use Android's device backup, Android or your device maker may copy app data to your own Google account under the device's backup settings; that is controlled by your device, not by us.</p>
-
-  <h3>Cloud save (optional, Google Play Games)</h3>
-  <p>If you sign in to Google Play Games (Settings, Cloud save), SORTVERSE saves your game progress (levels, coins, gems, decorations and purchase records) to your Play Games account so you can restore it on a new phone. This data is stored and processed by Google under Google's privacy policy; we do not receive your name, email or account identifier. You can turn this off by not signing in. You can delete the saved data in Google Play Games settings (Play Games, Settings, Delete Play Games account &amp; data) or by deleting the saved game there.</p>
-
-  <h3>Leaderboards (optional, Google Play Games)</h3>
-  <p>If you sign in to Google Play Games, SORTVERSE submits two scores to Google Play Games leaderboards: your total stars and your longest daily reward streak. Other players can see these scores together with your Play Games profile name and avatar, according to your own Play Games settings (profile visibility). The scores and the profile are stored and processed by Google under Google's privacy policy; we do not receive your name, email, account identifier or scores. You can leave the leaderboards by not signing in, and you can hide your profile or delete your Play Games data in Google Play Games settings.</p>
-
-  <h3>Achievements (optional, Google Play Games)</h3>
-  <p>If you sign in to Google Play Games, SORTVERSE also reports the achievements you unlock in the game (for example "Win 5 levels") to Google Play Games, so they appear in your Play Games achievements list. Other players can see them according to your own Play Games settings. This data is stored and processed by Google under Google's privacy policy; we do not receive your name, email or account identifier. Without signing in, nothing is reported.</p>
-
-  <h2>5. Third parties</h2>
-  <p>The Game is built with the Unity engine and uses Unity's in-app purchasing package (for Google Play Billing). We do not use Unity's online services, advertising, analytics or crash-reporting features, and we do not send any data to Unity. The Game's only network contacts are Google Play (purchases, section 2), the Google time request (section 3) and, if you sign in, Google Play Games (cloud save, leaderboards and achievements, section 4), plus a link that opens the Google Play subscription page in your browser or the Play Store when you tap "Manage". Google Play may also collect information under its own policies when you download or update apps.</p>
-
-  <h2>6. Children</h2>
-  <p>The Game is intended for players aged 13 and older. It is not directed to children under 13, and we do not knowingly collect personal information from anyone, including children. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
-
-  <h2>7. Your rights and deleting your data</h2>
-  <p>Because we do not collect personal data, there is no personal data held by us for you to access, correct or delete. To remove everything the Game stored on your device, uninstall the Game or clear its data in your device settings (Settings, Apps, SORTVERSE, Storage, Clear data). Purchases are tied to your Google account and are managed with Google; after reinstalling you can restore them with "Restore purchases". Cloud save and leaderboard data are held by Google in your Play Games account; you can delete them in Google Play Games settings as described in section 4. For any privacy question, including questions under the GDPR or the Turkish KVKK, contact <a href="mailto:irasyazilim@gmail.com">irasyazilim@gmail.com</a>.</p>
-
-  <h2>8. Future online features</h2>
-  <p>Cloud save, leaderboards and achievements are described in section 4. We plan to add further online features later, such as friends, clubs and multiplayer. <strong>Before any such feature is released, we will update this policy</strong> to describe exactly what data is collected, why, how long it is kept and how you can request its deletion. We will also update the Google Play Data safety section at the same time.</p>
-
-  <h2>9. Changes to this policy</h2>
-  <p>We will post any changes on this page and update the effective date above.</p>
-
-  <hr>
-
-  <h1 lang="tr"><span>SORTVERSE</span> — Gizlilik Politikası</h1>
-  <p class="meta" lang="tr">Yürürlük tarihi: 24 Kasım 2026 · Geliştirici: ir-As Games · İletişim: <a href="mailto:irasyazilim@gmail.com">irasyazilim@gmail.com</a></p>
-  <ul lang="tr">
-    <li>Geliştirici olarak oyun aracılığıyla <strong>hiçbir kişisel veri toplamayız, saklamayız veya paylaşmayız.</strong> Hesap veya giriş gerekmez (Google Play Games girişi isteğe bağlıdır). Reklam yoktur, Reklam Kimliği kullanılmaz. Analitik, takip veya çökme raporlama hizmeti yoktur. Bize veri gönderen bir sunucumuz yoktur.</li>
-    <li><strong>Satın almalar ve abonelik</strong> (altın/elmas paketleri, Başlangıç Paketi, Sezon Bileti, süreli teklifler, aylık VIP) Google Play üzerinden işlenir. Kart veya hesap bilgileriniz bize ulaşmaz. Oyun, Google'ın onayının imzasını cihazınızda denetler ve cihazınızda küçük bir kayıt tutar (sipariş numarası, ürün adı, teslim edildi mi). Bu kayıt cihazınızdan çıkmaz. VIP, siz Google Play'de iptal edene kadar her ay otomatik yenilenir; "Yönet" düğmesi Google Play abonelik sayfasını açar.</li>
-    <li><strong>Saat isteği:</strong> Süreli teklifler ve Sezon Bileti için oyun, güvenilir bir tarih almak üzere <code>https://www.google.com/generate_204</code> adresine tek bir HTTPS isteği gönderir (açılışta, uygulamaya dönüşte ve açıkken yaklaşık altı saatte bir). İsteğe hiçbir tanımlayıcı veya kişisel bilgi eklenmez. Her web isteğinde olduğu gibi Google, IP adresinizi ve standart teknik istek bilgisini alır. Biz hiçbir şey almayız. İstek başarısız olursa oyun çalışmaya devam eder, süreli özellikler gizlenir.</li>
-    <li>İlerlemeniz, ayarlarınız ve satın alma kaydınız cihazınızda saklanır (isteğe bağlı bulut kayıt aşağıda). Oyunu kaldırarak veya uygulama verisini temizleyerek hepsini silebilirsiniz. Satın alımlarınız Google hesabınıza bağlıdır; yeniden kurulumdan sonra "Satın alımları geri yükle" ile geri getirilir.</li>
-    <li>Oyun <strong>13 yaş ve üzeri</strong> oyuncular içindir; 13 yaş altındaki çocuklara yönelik değildir.</li>
-    <li><strong>Bulut kayıt (isteğe bağlı):</strong> Google Play Games'e giriş yaparsanız ilerlemeniz (seviyeler, altın, elmas, dekorasyonlar, satın alma kayıtları) kendi Play Games hesabınıza kaydedilir. Bu veriyi Google saklar ve işler; adınız, e-postanız veya hesap kimliğiniz bize ulaşmaz. Giriş yapmazsanız hiçbir şey gönderilmez. Silmek için Play Games ayarlarını kullanın.</li>
-    <li><strong>Sıralama tabloları (isteğe bağlı):</strong> Google Play Games'e giriş yaparsanız toplam yıldızınız ve en uzun günlük ödül seriniz Play Games sıralama tablolarına gönderilir. Diğer oyuncular bu skorları, kendi Play Games ayarlarınıza göre profil adınız ve avatarınızla birlikte görebilir. Bu veriyi Google saklar ve işler; biz almayız.</li>
-    <li><strong>Başarımlar (isteğe bağlı):</strong> Google Play Games'e giriş yaparsanız oyunda açtığınız başarımlar (ör. "5 bölüm kazan") Play Games başarım listenize bildirilir; diğer oyuncular bunları kendi Play Games ayarlarınıza göre görebilir. Bu veriyi Google saklar ve işler; biz almayız.</li>
-    <li>Arkadaşlar, kulüpler ve çok oyunculu mod gibi başka çevrimiçi özellikler eklenmeden <strong>önce</strong> bu politika ve Google Play Veri güvenliği bölümü güncellenecektir.</li>
-    <li>6698 sayılı KVKK ve GDPR kapsamındaki sorularınız için: <a href="mailto:irasyazilim@gmail.com">irasyazilim@gmail.com</a></li>
-  </ul>
+<p class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></p>
+<section id="en" lang="en">
+<h1>SORTVERSE Privacy Policy</h1>
+<p><strong>Effective date:</strong> 10 December 2026
+<strong>Who we are:</strong> İsmail Ayyıldız, trading as ir-As Games, Turkey ("we", "us"). We are the data controller (veri sorumlusu).
+<strong>Contact for privacy, deletion and support:</strong> <a href="mailto:info@irasgames.com">info@irasgames.com</a></p>
+<p>This policy covers the SORTVERSE game for Android ("the Game"), offline and online. <strong>The Game works fully offline.</strong> Online features are optional: nothing about you reaches our server unless you turn them on. Each online section below applies only when you use that feature; a feature that is not yet in your version of the Game collects nothing.</p>
+<h2>1. Short version</h2>
+<ul>
+<li>No ads, no advertising ID, no analytics or tracking tools, no crash-reporting service. We do not sell your data.</li>
+<li>Offline, your progress stays on your phone. We receive nothing.</li>
+<li>If you turn on online features, our server in France (EU) keeps an account with random IDs, your purchases and gems, and the data of the online features you use (leagues, friends and clubs, Sort Race).</li>
+<li>We never ask for your real name, email, phone number, contacts, location or photos.</li>
+<li>You can delete your online account at any time in the Game or through our web page (section 10).</li>
+</ul>
+<h2>2. Playing offline</h2>
+<ul>
+<li><strong>On your phone:</strong> progress, settings, coins, decorations and a record of your purchases are saved in the Game's private storage. We do not receive this file. Android's own device backup may copy it to your Google account, under your device settings.</li>
+<li><strong>Purchases</strong> go through Google Play Billing. We never see your card or payment details. With online features off, the Game checks Google's purchase confirmation on your phone and keeps the record there. VIP renews monthly until you cancel it in Google Play (Payments and subscriptions, Subscriptions) or with the "Manage" button in the Game. Refunds follow Google Play's rules.</li>
+<li><strong>Time check:</strong> for timed offers and the Season Pass, the Game reads the current time from a web request at start, on return and about every six hours. With online features off it asks Google (<code>www.google.com/generate_204</code>); with them on it asks our server first and Google only as a fallback. The request carries no ID and nothing about you; the server that answers sees your IP address, like any web request.</li>
+<li><strong>Google Play Games (optional):</strong> if you sign in, Google stores your cloud save, submits your total stars and longest daily reward streak to leaderboards and records your achievements. Other players may see your Play Games name, picture, scores and achievements according to your Play Games settings. This is Google's service under Google's privacy policy (https://policies.google.com/privacy); we do not receive your Play Games name, email, scores or saves. Delete this data in Play Games (Settings, Delete Play Games account &amp; data).</li>
+<li>The Game is built with Unity. We do not use Unity's online, ads, analytics or crash services and send no data to Unity.</li>
+</ul>
+<h2>3. Turning on online features</h2>
+<p>The Game asks once before anything is sent. <strong>"Continue"</strong> turns online features on; <strong>"Not now"</strong> keeps the Game offline, and you can switch them on later in Settings, <strong>Online features</strong>. Turning them off deletes your online account (section 10).</p>
+<p>When you turn them on, our server creates an <strong>online account</strong> with:</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Install ID</td>
+<td>A random number made by the Game, kept in its private storage. Not taken from your phone's hardware.</td>
+</tr>
+<tr>
+<td>Account ID</td>
+<td>A random ID made by our server. Its first 8 characters are your <strong>support code</strong> (Settings, Online account).</td>
+</tr>
+<tr>
+<td>Play Games player ID</td>
+<td>Only if you use Google Play Games: received from Google so you get the same account on a new phone. We do not ask Google for your email or profile, and we do not keep your Play Games name or picture.</td>
+</tr>
+<tr>
+<td>Generated name, picture, frame</td>
+<td>Two words from the Game's word lists plus a number (for example "Mango Otter 4821"), and a picture and frame from the Game's own set.</td>
+</tr>
+<tr>
+<td>Sign-in tokens</td>
+<td>Kept only on your phone.</td>
+</tr>
+<tr>
+<td>Connection data</td>
+<td>Your IP address, the time and technical details of each request, in our server logs (section 8).</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Purchases and gems (online)</h2>
+<ul>
+<li>When you buy something, the Game sends Google's signed purchase confirmation to our server. Our server asks Google Play whether it is genuine and not refunded, then delivers it exactly once.</li>
+<li>We store: order number, product, purchase and refund state, times, test flag and the country code Google includes, plus what we delivered.</li>
+<li><strong>Gems</strong> are kept in an online wallet with a history of each change (amount, reason, time). Passes, themes, items and your VIP status and end date are recorded with your account. Coins stay on your phone.</li>
+<li>The first time you go online, your existing gems and local purchase record are moved to the online wallet once; we keep a record of that move.</li>
+<li>The Game keeps the purchase confirmations of the last 30 days on your phone, so they can be sent again if our server has to be restored from a backup.</li>
+<li>If a purchase is refunded, we remove what it delivered.</li>
+<li>Deleting your online account does <strong>not</strong> cancel VIP. Cancel it in Google Play.</li>
+</ul>
+<h2>5. Weekly leagues</h2>
+<p>When you play league boards:
+- We store your tier, your points, wins and stars per week, your league tickets and the weekly result and rewards.
+- The moves you make on a league board are sent to our server, which replays them to check the result. We keep the result, not the board recording.
+- The other players in your league group (up to 30) see your <strong>generated name</strong>, picture and points. Custom names never show in league tables.</p>
+<h2>6. Friends, clubs, names, quick chat, reports and blocking</h2>
+<p>When you use these features:
+- <strong>Friends:</strong> you add friends only with a friend code (<code>SV-XXXX-XXXX</code>) that you share yourself. We store your friend code, your friend list, requests and blocks, and your setting "Friend requests: anyone with my code / nobody".
+- <strong>Profile card:</strong> friends and club members can open a card with your name, picture, league tier, Sort Race tier, levels won, total stars and club.
+- <strong>Custom name (optional):</strong> you can replace the generated name with your own. Friends, club members and private-room opponents see it. Please do not use your real name. Before your first custom name or club, we record that you accepted the Terms of Use (version and time).
+- <strong>Clubs:</strong> we store the club's name, badge, language, preset description, members and roles, and the club's weekly score (from members' league points). Open clubs can be found by name.
+- <strong>Quick chat:</strong> club members can send only preset phrases and emotes (no free text, no private messages). Messages are visible to club members and kept 30 days.
+- <strong>Reports:</strong> you can report a player or club (reason: name, cheating, other). We store who reported whom, the reason, where it happened, the time and the reported name. Reports are reviewed by a person. A name reported by 3 players within 7 days is replaced by a generated name until reviewed.
+- <strong>Blocking</strong> hides a player from you everywhere and stops friend requests both ways.
+- <strong>In-game notices</strong> (for example "friend request accepted") are stored on our server until the Game has shown them.</p>
+<h2>7. Sort Race (real-time 1v1)</h2>
+<p>When you race:
+- <strong>Your opponent sees</strong> your generated name (your custom name only in private rooms with a friend), picture, frame, race tier, your progress during the race, your connection state and preset emotes. Never your rating number, club, country or account ID.
+- <strong>We store</strong> your rating, your last 50 races and the boards you have played, daily and season counts and rewards.
+- <strong>Match records</strong> (both players' account IDs, the board, every move with the server's time, the result and connection round-trip times) are kept <strong>90 days</strong> to settle disputes and check for cheating.
+- <strong>Recorded runs:</strong> the progress timeline of a ranked race (rating rounded to 50, progress over time, finish time, date) may be used as an anonymous practice opponent, labelled "Recorded run (not live)". No name or ID is stored with it. Kept <strong>180 days</strong>.
+- <strong>Fair play checks:</strong> unusual results (for example machine-speed moves) create a flag that a person reviews. There is no automatic ban.
+- <strong>Play Integrity (only if we turn it on later):</strong> when you enter a ranked race, Google's Play Integrity service tells us whether the Game and the device look genuine. We store only the result for fair-play checks.
+- The top 50 rating list shows generated names and tiers only.</p>
+<h2>8. How long we keep data</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Kept for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Online account, names, wallet and history, items, VIP status, league and Sort Race records, friends, club membership</td>
+<td>Until you delete the account or turn off online features. Accounts with no connection for <strong>24 months</strong> are deleted automatically.</td>
+</tr>
+<tr>
+<td>Purchase records</td>
+<td><strong>5 years</strong> after the purchase, also after account deletion (refunds, chargebacks, fraud). After deletion they keep only the random ID of the deleted account.</td>
+</tr>
+<tr>
+<td>Club quick-chat messages</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Weekly league and club tables</td>
+<td>90 days after the week ends (the time to collect rewards)</td>
+</tr>
+<tr>
+<td>Sort Race match records</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Recorded runs (anonymous)</td>
+<td>180 days</td>
+</tr>
+<tr>
+<td>Reports</td>
+<td>As long as the reported account or club exists. If you delete your account, your ID is removed from the reports you made.</td>
+</tr>
+<tr>
+<td>Deletion record (deleted account ID and time only)</td>
+<td>As long as needed so that old sign-ins stay blocked</td>
+</tr>
+<tr>
+<td>Server logs (IP address, time, request, app version)</td>
+<td>At most 14 days</td>
+</tr>
+<tr>
+<td>Server backups</td>
+<td>14 days on our server; encrypted copies 30 days</td>
+</tr>
+<tr>
+<td>Emails you send us</td>
+<td>Until answered, at most <strong>2 years</strong></td>
+</tr>
+<tr>
+<td>Purchase confirmations on your phone</td>
+<td>30 days</td>
+</tr>
+</tbody>
+</table>
+<h2>9. Where your data is and who helps us</h2>
+<ul>
+<li><strong>Our server</strong> runs on hardware we rent from <strong>OVH</strong> in <strong>France (EU)</strong>, with open-source software (Nakama, PostgreSQL) that we run ourselves. OVH does not use your data.</li>
+<li><strong>Backups</strong> are made daily. Copies are <strong>encrypted on our server</strong> before they leave it and kept in our Google Drive storage and on a storage server we rent from Contabo. Neither Google nor Contabo can read them; the key is kept offline by us.</li>
+<li><strong>Google</strong> provides Google Play (payments), Google Play Games (sign-in), the Play Developer API (purchase and refund checks) and, if enabled, Play Integrity, under Google's own terms.</li>
+<li>We manage the server from Turkey. Your data is therefore stored in the EU and accessed from Turkey (a transfer abroad under KVKK Article 9).</li>
+<li>We share data only with these providers, as far as they need it, or when the law requires it. We never sell it or use it for advertising.</li>
+<li>All connections to our server are encrypted (HTTPS and secure WebSocket).</li>
+</ul>
+<h2>10. Deleting your data</h2>
+<p><strong>In the Game:</strong> Settings, <strong>Online account</strong>, <strong>Delete online account</strong>, then confirm twice. Turning off <strong>Online features</strong> also deletes the online account after you confirm. If your phone is offline, online features turn off at once and the deletion reaches our server the next time the Game connects.</p>
+<p><strong>Without the Game:</strong> see https://ismailayyldiz-sketch.github.io/sortverse-legal/delete-account/ or email <a href="mailto:info@irasgames.com">info@irasgames.com</a> with the subject "Delete my SORTVERSE account" and your support code or the Google Play order number (starts with "GPA.") of a SORTVERSE purchase. We delete the account within 30 days and confirm by email.</p>
+<p><strong>Deleted:</strong> your account and IDs, names, wallet and history, items, passes, VIP status, league records, friends, friend code, club membership (a club you lead passes to another member, or closes if you are alone), your quick-chat messages, reports about you, your Sort Race rating, history and flags.</p>
+<p><strong>Kept</strong> for the times in section 8: purchase records, match records and recorded runs until they expire, the reports you made (without your ID), server logs and backups until they expire. If a backup is ever restored, deleted accounts are deleted again.</p>
+<p><strong>Not affected:</strong> progress and coins on your phone (uninstall or clear the Game's data), your Google Play Games data (delete it in Play Games) and your VIP subscription (cancel it in Google Play). Gems are lost; the Season Pass, themes and VIP can be restored from Google Play to a new account.</p>
+<h2>11. Why we use your data, and your rights</h2>
+<p><strong>Why:</strong> to provide the features you turn on (account, purchases, leagues, friends, clubs, races); our legitimate interest in a secure, fair game (logs, fraud and cheat checks, reports, keeping purchase records for refunds); and to answer your requests. We make no automated decisions with legal or similar effects; fair-play flags are always reviewed by a person.</p>
+<p><strong>Your rights (GDPR and KVKK Article 11):</strong> you can ask what data we hold, get a copy, have it corrected or deleted, object to or restrict its use, and receive it in a portable format. Write to <a href="mailto:info@irasgames.com">info@irasgames.com</a> with your support code; we may ask for a second detail (for example an order number) to confirm the account is yours. We answer within 30 days, free of charge. You can also complain to your data protection authority, or in Turkey to the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu).</p>
+<h2>12. Children</h2>
+<p>The Game is for players aged 13 and older and is not directed to children under 13. We do not knowingly collect data from children under 13. If you think a child under 13 has an online account, write to us and we will delete it.</p>
+<h2>13. Changes</h2>
+<p>We post changes on this page and update the effective date. If a change affects what we collect, the Game tells you before it applies.</p>
+</section>
+<hr>
+<section id="tr" lang="tr">
+<h1>SORTVERSE Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 10 Aralık 2026
+<strong>Biz kimiz:</strong> İsmail Ayyıldız, ir-As Games ticari adıyla, Türkiye ("biz"). Veri sorumlusu biziz.
+<strong>Gizlilik, silme ve destek için iletişim:</strong> <a href="mailto:info@irasgames.com">info@irasgames.com</a></p>
+<p>Bu politika, Android için SORTVERSE oyununu ("Oyun") çevrimdışı ve çevrimiçi olarak kapsar. <strong>Oyun tamamen çevrimdışı çalışır.</strong> Çevrimiçi özellikler isteğe bağlıdır: siz açmadıkça sizinle ilgili hiçbir şey sunucumuza ulaşmaz. Aşağıdaki her çevrimiçi bölüm yalnızca o özelliği kullandığınızda geçerlidir; Oyun'un sizdeki sürümünde henüz bulunmayan bir özellik hiçbir veri toplamaz.</p>
+<h2>1. Kısaca</h2>
+<ul>
+<li>Reklam, reklam kimliği, analitik veya takip aracı ve çökme raporlama hizmeti yoktur. Verilerinizi satmayız.</li>
+<li>Çevrimdışı oynarken ilerlemeniz telefonunuzda kalır. Bize hiçbir şey ulaşmaz.</li>
+<li>Çevrimiçi özellikleri açarsanız Fransa'daki (AB) sunucumuz rastgele kimliklerle bir hesap, satın alımlarınızı ve elmaslarınızı ve kullandığınız çevrimiçi özelliklerin verilerini (ligler, arkadaşlar ve kulüpler, Sort Race) saklar.</li>
+<li>Gerçek adınızı, e-postanızı, telefon numaranızı, rehberinizi, konumunuzu veya fotoğraflarınızı asla istemeyiz.</li>
+<li>Çevrimiçi hesabınızı istediğiniz zaman Oyun'dan veya web sayfamızdan silebilirsiniz (bölüm 10).</li>
+</ul>
+<h2>2. Çevrimdışı oynarken</h2>
+<ul>
+<li><strong>Telefonunuzda:</strong> ilerleme, ayarlar, altınlar, dekorasyonlar ve satın alma kaydınız Oyun'un özel depolama alanına kaydedilir. Bu dosya bize ulaşmaz. Android'in kendi cihaz yedeklemesi, cihaz ayarlarınıza göre bunu Google hesabınıza kopyalayabilir.</li>
+<li><strong>Satın almalar</strong> Google Play Faturalandırma üzerinden yapılır. Kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Çevrimiçi özellikler kapalıyken Oyun, Google'ın satın alma onayını telefonunuzda denetler ve kaydı orada tutar. VIP, Google Play'de (Ödemeler ve abonelikler, Abonelikler) veya Oyun'daki "Yönet" düğmesiyle iptal edene kadar her ay yenilenir. İadeler Google Play'in kurallarına göre yapılır.</li>
+<li><strong>Saat kontrolü:</strong> süreli teklifler ve Sezon Bileti için Oyun güncel saati açılışta, uygulamaya dönüşte ve yaklaşık altı saatte bir bir web isteğinden okur. Çevrimiçi özellikler kapalıyken Google'a (<code>www.google.com/generate_204</code>), açıkken önce sunucumuza, yalnızca o cevap vermezse Google'a sorar. İstek hiçbir kimlik veya sizinle ilgili bilgi taşımaz; her web isteğinde olduğu gibi cevap veren sunucu IP adresinizi görür.</li>
+<li><strong>Google Play Games (isteğe bağlı):</strong> giriş yaparsanız Google bulut kaydınızı saklar, toplam yıldızlarınızı ve en uzun günlük ödül serinizi sıralamalara gönderir ve başarımlarınızı kaydeder. Diğer oyuncular, Play Games ayarlarınıza göre Play Games adınızı, resminizi, puanlarınızı ve başarımlarınızı görebilir. Bu, Google'ın gizlilik politikasına (https://policies.google.com/privacy) tabi bir Google hizmetidir; Play Games adınız, e-postanız, puanlarınız veya kayıtlarınız bize ulaşmaz. Bu verileri Play Games'ten silebilirsiniz (Ayarlar, Play Games hesabını ve verilerini sil).</li>
+<li>Oyun Unity ile yapılmıştır. Unity'nin çevrimiçi, reklam, analitik veya çökme hizmetlerini kullanmayız ve Unity'ye veri göndermeyiz.</li>
+</ul>
+<h2>3. Çevrimiçi özellikleri açmak</h2>
+<p>Oyun, herhangi bir şey gönderilmeden önce bir kez sorar. <strong>"Devam"</strong> çevrimiçi özellikleri açar; <strong>"Şimdi değil"</strong> Oyun'u çevrimdışı tutar ve bunları daha sonra Ayarlar, <strong>Çevrimiçi özellikler</strong>'den açabilirsiniz. Kapatmak çevrimiçi hesabınızı siler (bölüm 10).</p>
+<p>Açtığınızda sunucumuz şu bilgilerle bir <strong>çevrimiçi hesap</strong> oluşturur:</p>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Nedir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kurulum kimliği</td>
+<td>Oyun'un oluşturduğu ve özel depolama alanında tuttuğu rastgele bir sayı. Telefonunuzun donanımından alınmaz.</td>
+</tr>
+<tr>
+<td>Hesap kimliği</td>
+<td>Sunucumuzun oluşturduğu rastgele bir kimlik. İlk 8 karakteri <strong>destek kodunuzdur</strong> (Ayarlar, Çevrimiçi hesap).</td>
+</tr>
+<tr>
+<td>Play Games oyuncu kimliği</td>
+<td>Yalnızca Google Play Games kullanıyorsanız: yeni bir telefonda aynı hesaba ulaşmanız için Google'dan alınır. Google'dan e-postanızı veya profilinizi istemeyiz; Play Games adınızı ve resminizi saklamayız.</td>
+</tr>
+<tr>
+<td>Üretilmiş ad, resim, çerçeve</td>
+<td>Oyun'un kelime listelerinden iki kelime ve bir sayı (örneğin "Mango Susamuru 4821") ile Oyun'un kendi setinden bir resim ve çerçeve.</td>
+</tr>
+<tr>
+<td>Oturum jetonları</td>
+<td>Yalnızca telefonunuzda tutulur.</td>
+</tr>
+<tr>
+<td>Bağlantı verileri</td>
+<td>Her isteğin IP adresi, zamanı ve teknik ayrıntıları, sunucu kayıtlarımızda (bölüm 8).</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Satın almalar ve elmaslar (çevrimiçi)</h2>
+<ul>
+<li>Bir şey satın aldığınızda Oyun, Google'ın imzalı satın alma onayını sunucumuza gönderir. Sunucumuz Google Play'e satın almanın gerçek olup olmadığını ve iade edilip edilmediğini sorar, sonra ürünü tam bir kez teslim eder.</li>
+<li>Sakladıklarımız: sipariş numarası, ürün, satın alma ve iade durumu, zamanlar, test bilgisi ve Google'ın eklediği ülke kodu ile teslim ettiklerimiz.</li>
+<li><strong>Elmaslar</strong>, her değişikliğin (miktar, neden, zaman) geçmişiyle birlikte çevrimiçi bir cüzdanda tutulur. Biletler, temalar, eşyalar ve VIP durumunuz ile bitiş tarihi hesabınıza kaydedilir. Altınlar telefonunuzda kalır.</li>
+<li>İlk kez çevrimiçi olduğunuzda mevcut elmaslarınız ve yerel satın alma kaydınız bir kez çevrimiçi cüzdana taşınır; bu taşımanın kaydını tutarız.</li>
+<li>Sunucumuz bir yedekten geri yüklenmek zorunda kalırsa yeniden gönderilebilmeleri için Oyun, son 30 günün satın alma onaylarını telefonunuzda tutar.</li>
+<li>Bir satın alma iade edilirse onunla teslim edileni geri alırız.</li>
+<li>Çevrimiçi hesabınızı silmek VIP'i <strong>iptal etmez</strong>. Google Play'den iptal edin.</li>
+</ul>
+<h2>5. Haftalık ligler</h2>
+<p>Lig bölümlerini oynadığınızda:
+- Lig kademenizi, her hafta için puanlarınızı, galibiyetlerinizi ve yıldızlarınızı, lig biletlerinizi ve haftalık sonuç ile ödülleri saklarız.
+- Bir lig bölümünde yaptığınız hamleler sunucumuza gönderilir; sunucu sonucu doğrulamak için bunları yeniden oynatır. Bölüm kaydını değil, sonucu saklarız.
+- Lig grubunuzdaki diğer oyuncular (en fazla 30) <strong>üretilmiş adınızı</strong>, resminizi ve puanlarınızı görür. Özel adlar lig tablolarında asla görünmez.</p>
+<h2>6. Arkadaşlar, kulüpler, adlar, hazır mesajlar, şikâyetler ve engelleme</h2>
+<p>Bu özellikleri kullandığınızda:
+- <strong>Arkadaşlar:</strong> arkadaşları yalnızca sizin paylaştığınız bir arkadaş koduyla (<code>SV-XXXX-XXXX</code>) eklersiniz. Arkadaş kodunuzu, arkadaş listenizi, istekleri ve engellemeleri ve "Arkadaşlık istekleri: kodumu bilen herkes / hiç kimse" ayarınızı saklarız.
+- <strong>Profil kartı:</strong> arkadaşlarınız ve kulüp üyeleri; adınızı, resminizi, lig kademenizi, Sort Race kademenizi, kazandığınız bölüm sayısını, toplam yıldızlarınızı ve kulübünüzü gösteren bir kart açabilir.
+- <strong>Özel ad (isteğe bağlı):</strong> üretilmiş adın yerine kendi adınızı koyabilirsiniz. Arkadaşlarınız, kulüp üyeleri ve özel odadaki rakipler bunu görür. Lütfen gerçek adınızı kullanmayın. İlk özel adınızdan veya kulübünüzden önce Kullanım Şartları'nı kabul ettiğinizi (sürüm ve zaman) kaydederiz.
+- <strong>Kulüpler:</strong> kulübün adını, rozetini, dilini, hazır açıklamasını, üyelerini ve rollerini ve kulübün haftalık puanını (üyelerin lig puanlarından) saklarız. Açık kulüpler adıyla aranabilir.
+- <strong>Hazır mesajlar:</strong> kulüp üyeleri yalnızca hazır cümleler ve ifadeler gönderebilir (serbest metin ve özel mesaj yoktur). Mesajları kulüp üyeleri görür; 30 gün saklanır.
+- <strong>Şikâyetler:</strong> bir oyuncuyu veya kulübü şikâyet edebilirsiniz (neden: ad, hile, diğer). Kimin kimi şikâyet ettiğini, nedeni, nerede olduğunu, zamanı ve şikâyet edilen adı saklarız. Şikâyetleri bir kişi inceler. 7 gün içinde 3 oyuncunun şikâyet ettiği bir ad, inceleme yapılana kadar üretilmiş bir adla değiştirilir.
+- <strong>Engelleme</strong>, bir oyuncuyu sizden her yerde gizler ve iki yönde de arkadaşlık isteklerini durdurur.
+- <strong>Oyun içi bildirimler</strong> (örneğin "arkadaşlık isteği kabul edildi"), Oyun bunları gösterene kadar sunucumuzda tutulur.</p>
+<h2>7. Sort Race (gerçek zamanlı 1'e 1)</h2>
+<p>Yarıştığınızda:
+- <strong>Rakibiniz</strong> üretilmiş adınızı (özel adınızı yalnızca bir arkadaşla özel odada), resminizi, çerçevenizi, yarış kademenizi, yarış sırasındaki ilerlemenizi, bağlantı durumunuzu ve hazır ifadeleri görür. reyting puanınızı, kulübünüzü, ülkenizi veya hesap kimliğinizi asla görmez.
+- <strong>Sakladıklarımız:</strong> reytinginiz, son 50 yarışınız ve oynadığınız bölümler, günlük ve sezonluk sayılar ve ödüller.
+- <strong>Maç kayıtları</strong> (iki oyuncunun hesap kimlikleri, bölüm, sunucu zamanıyla her hamle, sonuç ve bağlantı gecikme süreleri), anlaşmazlıkları çözmek ve hileyi denetlemek için <strong>90 gün</strong> saklanır.
+- <strong>Kayıtlı koşular:</strong> dereceli bir yarışın ilerleme zaman çizelgesi (50'ye yuvarlanmış reyting, zamana göre ilerleme, bitiş süresi, tarih), "Kayıtlı koşu (canlı değil)" etiketiyle anonim bir antrenman rakibi olarak kullanılabilir. Yanında hiçbir ad veya kimlik saklanmaz. <strong>180 gün</strong> saklanır.
+- <strong>Adil oyun denetimleri:</strong> olağan dışı sonuçlar (örneğin makine hızında hamleler) bir kişinin incelediği bir işaret oluşturur. Otomatik yasaklama yoktur.
+- <strong>Play Integrity (yalnızca ileride açarsak):</strong> dereceli bir yarışa girdiğinizde Google'ın Play Integrity hizmeti bize Oyun'un ve cihazın gerçek görünüp görünmediğini bildirir. Adil oyun denetimi için yalnızca sonucu saklarız.
+- En iyi 50 reyting listesi yalnızca üretilmiş adları ve kademeleri gösterir.</p>
+<h2>8. Verileri ne kadar saklıyoruz</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Süre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Çevrimiçi hesap, adlar, cüzdan ve geçmişi, eşyalar, VIP durumu, lig ve Sort Race kayıtları, arkadaşlar, kulüp üyeliği</td>
+<td>Hesabı silene veya çevrimiçi özellikleri kapatana kadar. <strong>24 ay</strong> hiç bağlanmayan hesaplar otomatik olarak silinir.</td>
+</tr>
+<tr>
+<td>Satın alma kayıtları</td>
+<td>Satın almadan sonra <strong>5 yıl</strong>, hesap silindikten sonra da (iadeler, ters ibrazlar, dolandırıcılık). Silmeden sonra içlerinde yalnızca silinen hesabın rastgele kimliği kalır.</td>
+</tr>
+<tr>
+<td>Kulüp hazır mesajları</td>
+<td>30 gün</td>
+</tr>
+<tr>
+<td>Haftalık lig ve kulüp tabloları</td>
+<td>Hafta bittikten sonra 90 gün (ödülleri toplama süresi)</td>
+</tr>
+<tr>
+<td>Sort Race maç kayıtları</td>
+<td>90 gün</td>
+</tr>
+<tr>
+<td>Kayıtlı koşular (anonim)</td>
+<td>180 gün</td>
+</tr>
+<tr>
+<td>Şikâyetler</td>
+<td>Şikâyet edilen hesap veya kulüp var olduğu sürece. Hesabınızı silerseniz yaptığınız şikâyetlerden kimliğiniz kaldırılır.</td>
+</tr>
+<tr>
+<td>Silme kaydı (yalnızca silinen hesap kimliği ve zaman)</td>
+<td>Eski oturumların engelli kalması için gerektiği kadar</td>
+</tr>
+<tr>
+<td>Sunucu kayıtları (IP adresi, zaman, istek, uygulama sürümü)</td>
+<td>En fazla 14 gün</td>
+</tr>
+<tr>
+<td>Sunucu yedekleri</td>
+<td>Sunucumuzda 14 gün; şifreli kopyalar 30 gün</td>
+</tr>
+<tr>
+<td>Bize gönderdiğiniz e-postalar</td>
+<td>Cevaplanana kadar, en fazla <strong>2 yıl</strong></td>
+</tr>
+<tr>
+<td>Telefonunuzdaki satın alma onayları</td>
+<td>30 gün</td>
+</tr>
+</tbody>
+</table>
+<h2>9. Verileriniz nerede ve bize kimler yardım ediyor</h2>
+<ul>
+<li><strong>Sunucumuz</strong>, <strong>Fransa'da (AB)</strong> <strong>OVH</strong>'den kiraladığımız donanımda, kendimiz çalıştırdığımız açık kaynaklı yazılımla (Nakama, PostgreSQL) çalışır. OVH verilerinizi kullanmaz.</li>
+<li><strong>Yedekler</strong> her gün alınır. Kopyalar sunucudan çıkmadan önce <strong>sunucumuzda şifrelenir</strong> ve Google Drive depolamamızda ile Contabo'dan kiraladığımız bir depolama sunucusunda tutulur. Google da Contabo da bunları okuyamaz; anahtar bizde çevrimdışı saklanır.</li>
+<li><strong>Google</strong>; Google Play'i (ödemeler), Google Play Games'i (giriş), Play Developer API'yi (satın alma ve iade kontrolü) ve açılırsa Play Integrity'yi kendi koşullarıyla sağlar.</li>
+<li>Sunucuyu Türkiye'den yönetiyoruz. Bu nedenle verileriniz AB'de saklanır ve Türkiye'den erişilir (KVKK madde 9 kapsamında yurt dışına aktarım).</li>
+<li>Verileri yalnızca bu sağlayıcılarla, ihtiyaç duydukları ölçüde veya kanun gerektirdiğinde paylaşırız. Asla satmayız ve reklam için kullanmayız.</li>
+<li>Sunucumuzla tüm bağlantılar şifrelidir (HTTPS ve güvenli WebSocket).</li>
+</ul>
+<h2>10. Verilerinizi silmek</h2>
+<p><strong>Oyun'da:</strong> Ayarlar, <strong>Çevrimiçi hesap</strong>, <strong>Çevrimiçi hesabı sil</strong>, ardından iki kez onaylayın. <strong>Çevrimiçi özellikler</strong>'i kapatmak da onayınızdan sonra çevrimiçi hesabı siler. Telefonunuz çevrimdışıysa çevrimiçi özellikler hemen kapanır ve silme isteği, Oyun bir sonraki bağlandığında sunucumuza ulaşır.</p>
+<p><strong>Oyun olmadan:</strong> https://ismailayyldiz-sketch.github.io/sortverse-legal/delete-account/ sayfasına bakın veya <a href="mailto:info@irasgames.com">info@irasgames.com</a> adresine "SORTVERSE hesabımı silin" konulu, destek kodunuzu ya da bir SORTVERSE satın alımının Google Play sipariş numarasını ("GPA." ile başlar) içeren bir e-posta gönderin. Hesabı 30 gün içinde siler ve e-postayla bildiririz.</p>
+<p><strong>Silinenler:</strong> hesabınız ve kimlikleri, adlar, cüzdan ve geçmişi, eşyalar, biletler, VIP durumu, lig kayıtları, arkadaşlar, arkadaş kodu, kulüp üyeliği (yönettiğiniz kulüp başka bir üyeye geçer, yalnızsanız kapanır), hazır mesajlarınız, hakkınızdaki şikâyetler, Sort Race reytinginiz, geçmişiniz ve işaretleriniz.</p>
+<p><strong>Saklananlar</strong> (bölüm 8'deki sürelerle): satın alma kayıtları, süreleri dolana kadar maç kayıtları ve kayıtlı koşular, yaptığınız şikâyetler (kimliğiniz olmadan), süreleri dolana kadar sunucu kayıtları ve yedekler. Bir yedek geri yüklenirse silinmiş hesaplar yeniden silinir.</p>
+<p><strong>Etkilenmeyenler:</strong> telefonunuzdaki ilerleme ve altınlar (Oyun'u kaldırın veya verilerini temizleyin), Google Play Games verileriniz (Play Games'ten silin) ve VIP aboneliğiniz (Google Play'den iptal edin). Elmaslar kaybolur; Sezon Bileti, temalar ve VIP, Google Play'den yeni bir hesaba geri yüklenebilir.</p>
+<h2>11. Verilerinizi neden kullanıyoruz ve haklarınız</h2>
+<p><strong>Neden (hukuki sebepler):</strong> açtığınız özellikleri sunmak (hesap, satın almalar, ligler, arkadaşlar, kulüpler, yarışlar; sözleşmenin ifası); güvenli ve adil bir oyun için meşru menfaatimiz (kayıtlar, dolandırıcılık ve hile denetimleri, şikâyetler, iadeler için satın alma kayıtlarının saklanması; bir hakkın tesisi, kullanılması veya korunması); ve taleplerinizi cevaplamak (hukuki yükümlülük). Verileri Oyun, sunucumuz ve Google Play aracılığıyla otomatik yollarla, bize yazdığınızda e-postayla toplarız. Hukuki veya benzeri etkisi olan otomatik kararlar vermeyiz; adil oyun işaretlerini her zaman bir kişi inceler.</p>
+<p><strong>Haklarınız (KVKK madde 11 ve GDPR):</strong> hangi verilerinizi tuttuğumuzu ve nasıl, hangi amaçla, kimlere aktararak işlediğimizi öğrenebilir, bir kopyasını alabilir, düzeltilmesini veya silinmesini ve bunun aktarılan kişilere bildirilmesini isteyebilir, işlenmesine itiraz edebilir veya kısıtlanmasını isteyebilir, verilerinizi taşınabilir biçimde alabilir ve kanuna aykırı işleme nedeniyle zarara uğradıysanız giderilmesini talep edebilirsiniz. Destek kodunuzla birlikte <a href="mailto:info@irasgames.com">info@irasgames.com</a> adresine yazın; hesabın size ait olduğunu doğrulamak için ikinci bir bilgi (örneğin bir sipariş numarası) isteyebiliriz. 30 gün içinde ücretsiz cevap veririz. Kişisel Verileri Koruma Kurulu'na veya AB'de yaşıyorsanız ülkenizin veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2>12. Çocuklar</h2>
+<p>Oyun 13 yaş ve üzeri oyuncular içindir ve 13 yaş altındaki çocuklara yönelik değildir. 13 yaş altındaki çocuklardan bilerek veri toplamayız. 13 yaş altındaki bir çocuğun çevrimiçi hesabı olduğunu düşünüyorsanız bize yazın, hesabı sileriz.</p>
+<h2>13. Değişiklikler</h2>
+<p>Değişiklikleri bu sayfada yayımlar ve yürürlük tarihini güncelleriz. Bir değişiklik topladıklarımızı etkiliyorsa Oyun, değişiklik uygulanmadan önce sizi bilgilendirir.</p>
+</section>
 </div>
 </main>
 </body>
